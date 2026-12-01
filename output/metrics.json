@@ -1,0 +1,429 @@
+{
+  "snapshot": "2026-10-31",
+  "bridge": {
+    "finance_inr": 1730727640.0,
+    "finance_cr": 173.0728,
+    "finance_deals": 1472,
+    "crm_raw_inr": 1529142055.9499998,
+    "crm_raw_cr": 152.9142,
+    "crm_fx_cr": 164.9828,
+    "entered_book_inr": 1729925701.4,
+    "entered_book_cr": 172.9926,
+    "entered_deals": 1472,
+    "residual_inr": 801938.5999999046,
+    "steps": [
+      {
+        "step": "CRM pull: Closed Won, close date 1 Apr\u201331 Oct 2026, sum of amount, currency ignored, blanks dropped",
+        "inr": 1529142055.9499998,
+        "deals_in_pull": 1407
+      },
+      {
+        "step": "Convert USD, AED and SGD at the FX Rates tab",
+        "delta_inr": 120686330.0,
+        "inr": 1649828385.9499998
+      },
+      {
+        "step": "Fill blank won amounts from line-item net (56 deals). 3 won deals have neither amount nor lines.",
+        "delta_inr": 56714305.0,
+        "inr": 1706542690.9499998,
+        "deals_still_blank": 3
+      },
+      {
+        "step": "Replace the header with the sum of line-item net where both exist. The header and the lines disagree on 149 FY27 wins.",
+        "delta_inr": 16808110.449999996,
+        "inr": 1723350801.3999999
+      },
+      {
+        "step": "Book on the date the deal entered Closed Won, not the close date. Add 10 deals whose close date sits outside the window; remove 4 whose close date is inside but the win was recorded outside.",
+        "delta_inr": 6574900.0,
+        "inr": 1729925701.3999999
+      },
+      {
+        "step": "Residual versus the finance ledger. Not forced into a category.",
+        "delta_inr": 801938.5999999046,
+        "inr": 1730727640.0
+      }
+    ],
+    "by_pod": {
+      "Enterprise Pod": {
+        "finance_cr": 80.0685,
+        "crm_line_cr": 77.8204,
+        "finance_deals": 268
+      },
+      "International Pod": {
+        "finance_cr": 12.9993,
+        "crm_line_cr": 13.5454,
+        "finance_deals": 125
+      },
+      "Mid-Market Pod": {
+        "finance_cr": 38.207,
+        "crm_line_cr": 39.2015,
+        "finance_deals": 434
+      },
+      "Partnerships Pod": {
+        "finance_cr": 33.338,
+        "crm_line_cr": 33.2159,
+        "finance_deals": 323
+      },
+      "SMB Pod": {
+        "finance_cr": 8.46,
+        "crm_line_cr": 9.2094,
+        "finance_deals": 322
+      }
+    },
+    "by_month_finance_cr": {
+      "2026-04-01": 23.0003,
+      "2026-05-01": 22.2642,
+      "2026-06-01": 20.8402,
+      "2026-07-01": 23.8017,
+      "2026-08-01": 30.7837,
+      "2026-09-01": 25.665,
+      "2026-10-01": 26.7176
+    },
+    "by_motion_cr": {
+      "New business": 140.5835,
+      "Renewal and expansion": 32.4893
+    },
+    "ytd_quota_context": {}
+  },
+  "collections": {
+    "fy27_invoiced_cr": 167.2011,
+    "fy27_paid_cr": 103.1164,
+    "fy27_open_cr": 40.5388,
+    "overdue_cr": 24.1786,
+    "overdue_n": 154,
+    "credit_note_cr": -1.7975,
+    "median_days_to_pay": 46.0,
+    "collection_rate": 0.6167208152263294
+  },
+  "rates": {
+    "resolved_n": 9019,
+    "win_rate_count": 0.29626344384078057,
+    "cycle_median_days": 67.0,
+    "cycle_p75_days": 102.0,
+    "cycle_by_pod_median": {
+      "Enterprise Pod": 119.0,
+      "International Pod": 78.0,
+      "Mid-Market Pod": 71.0,
+      "Partnerships Pod": 70.0,
+      "SMB Pod": 45.0
+    },
+    "cycle_by_type_median": {
+      "New Business": 71.0,
+      "Renewal": 23.0,
+      "Upsell / Cross-sell": 68.0
+    },
+    "stage_p": {
+      "Lead": 0.243,
+      "Meeting Fixed": 0.266,
+      "Demo & Requirements": 0.317,
+      "Questionnaire": 0.428,
+      "Scoping (Sales Ops)": 0.502,
+      "Procurement": 0.603,
+      "Negotiation": 0.782,
+      "Signed PO Received": 0.92,
+      "Invoice Request": 0.92,
+      "Invoice Sent": 0.92
+    }
+  },
+  "diagnosis": {
+    "open_n": 2719,
+    "open_header_cr": 453.8718,
+    "slipped_n": 1269,
+    "slipped_cr": 192.7078,
+    "pushed_2plus_value_share": 0.5183377589547881,
+    "pushed_2plus_n": 1237,
+    "null_amount_n": 311,
+    "null_deal_type_n": 470,
+    "null_lost_reason_n": 1524,
+    "lost_n": 6347,
+    "dup_domains": 216,
+    "india_spellings": 4539,
+    "country_variants": 20,
+    "ae_exits_fy27_ytd": 12,
+    "enterprise_exits_since_aug": 5,
+    "enterprise_active_ae": 25,
+    "enterprise_planned_ae": 39,
+    "enterprise_plan_cr": 229.0,
+    "enterprise_quota_cr": 157.221,
+    "sdr_n": 40,
+    "sdr_manager": "Suresh Gill"
+  },
+  "forecast_bias": {
+    "commit_cr": 199.5021,
+    "actual_cr": 173.0728,
+    "commit_over_actual": 1.1527063672479396,
+    "best_over_actual": 1.7030531318607707
+  },
+  "capacity": {
+    "active_ae": 123,
+    "inactive_ae": 15,
+    "planned_ae": 167,
+    "active_quota_inr": 3122730000.0,
+    "remaining_active_quota_inr": 1420380000.0,
+    "ytd_active_quota_inr": 1702350000.0,
+    "attainment_vs_active_quota": 1.0166696860222633,
+    "unallocated_vs_plan_inr": 857270000.0,
+    "offer_accepted_fy27_inr": 35205000.0,
+    "by_pod": {
+      "Enterprise Pod": {
+        "plan_cr": 229.0,
+        "active_quota_cr": 157.221,
+        "ytd_quota_cr": 85.587,
+        "remaining_quota_cr": 71.634,
+        "active_ae": 25,
+        "planned_ae": 39
+      },
+      "International Pod": {
+        "plan_cr": 32.0,
+        "active_quota_cr": 36.398,
+        "ytd_quota_cr": 19.746,
+        "remaining_quota_cr": 16.652,
+        "active_ae": 24,
+        "planned_ae": 32
+      },
+      "Mid-Market Pod": {
+        "plan_cr": 65.5,
+        "active_quota_cr": 53.047,
+        "ytd_quota_cr": 28.888,
+        "remaining_quota_cr": 24.159,
+        "active_ae": 31,
+        "planned_ae": 40
+      },
+      "Partnerships Pod": {
+        "plan_cr": 54.5,
+        "active_quota_cr": 50.379,
+        "ytd_quota_cr": 27.721,
+        "remaining_quota_cr": 22.658,
+        "active_ae": 18,
+        "planned_ae": 23
+      },
+      "SMB Pod": {
+        "plan_cr": 17.0,
+        "active_quota_cr": 15.228,
+        "ytd_quota_cr": 8.293,
+        "remaining_quota_cr": 6.935,
+        "active_ae": 25,
+        "planned_ae": 33
+      }
+    }
+  },
+  "pipeline_expected_inr": 1035148205.0213699,
+  "pipeline_expected_cr": 103.5148,
+  "open_deals_valued": 2713,
+  "unborn": {
+    "run_rate_cr": 27.7221,
+    "total_cr": 66.8752,
+    "months": [
+      {
+        "month": "2026-11-01",
+        "days_from_snapshot": 30,
+        "unborn_share": 0.1625,
+        "unborn_inr": 45038448.090193935,
+        "unborn_cr": 4.5038
+      },
+      {
+        "month": "2026-12-01",
+        "days_from_snapshot": 61,
+        "unborn_share": 0.2969,
+        "unborn_inr": 82314575.47578795,
+        "unborn_cr": 8.2315
+      },
+      {
+        "month": "2027-01-01",
+        "days_from_snapshot": 92,
+        "unborn_share": 0.4808,
+        "unborn_inr": 133283946.56757262,
+        "unborn_cr": 13.3284
+      },
+      {
+        "month": "2027-02-01",
+        "days_from_snapshot": 120,
+        "unborn_share": 0.6513,
+        "unborn_inr": 180548213.7038878,
+        "unborn_cr": 18.0548
+      },
+      {
+        "month": "2027-03-01",
+        "days_from_snapshot": 151,
+        "unborn_share": 0.8209,
+        "unborn_inr": 227566708.13455832,
+        "unborn_cr": 22.7567
+      }
+    ]
+  },
+  "future_months": [
+    {
+      "month": "2026-11-01",
+      "pipeline_inr": 243038634.76576877,
+      "unborn_inr": 45038448.090193935,
+      "total_inr": 288077082.8559627,
+      "pipeline_cr": 24.3039,
+      "unborn_cr": 4.5038,
+      "total_cr": 28.8077
+    },
+    {
+      "month": "2026-12-01",
+      "pipeline_inr": 334665259.2991375,
+      "unborn_inr": 82314575.47578795,
+      "total_inr": 416979834.7749254,
+      "pipeline_cr": 33.4665,
+      "unborn_cr": 8.2315,
+      "total_cr": 41.698
+    },
+    {
+      "month": "2027-01-01",
+      "pipeline_inr": 247130619.32034376,
+      "unborn_inr": 133283946.56757262,
+      "total_inr": 380414565.8879164,
+      "pipeline_cr": 24.7131,
+      "unborn_cr": 13.3284,
+      "total_cr": 38.0415
+    },
+    {
+      "month": "2027-02-01",
+      "pipeline_inr": 123898106.53212,
+      "unborn_inr": 180548213.7038878,
+      "total_inr": 304446320.2360078,
+      "pipeline_cr": 12.3898,
+      "unborn_cr": 18.0548,
+      "total_cr": 30.4446
+    },
+    {
+      "month": "2027-03-01",
+      "pipeline_inr": 86415585.104,
+      "unborn_inr": 227566708.13455832,
+      "total_inr": 313982293.2385583,
+      "pipeline_cr": 8.6416,
+      "unborn_cr": 22.7567,
+      "total_cr": 31.3982
+    }
+  ],
+  "future_cr": 170.39,
+  "landing_base_cr": 343.4628,
+  "landing_low_cr": 294.498,
+  "landing_high_cr": 371.9381,
+  "commit_inr": 3151107640.0,
+  "commit_cr": 315.1108,
+  "stretch_cr": 343.4628,
+  "landing_base_inr": 3434627736.9933705,
+  "landing_low_inr": 2944979560.2541647,
+  "landing_high_inr": 3719381138.841401,
+  "pod_forecast": {
+    "Enterprise Pod": {
+      "ytd_cr": 80.0685,
+      "pipeline_cr": 44.2683,
+      "unborn_cr": 30.9384,
+      "landing_cr": 155.2752
+    },
+    "International Pod": {
+      "ytd_cr": 12.9993,
+      "pipeline_cr": 16.2208,
+      "unborn_cr": 5.0229,
+      "landing_cr": 34.2429
+    },
+    "Mid-Market Pod": {
+      "ytd_cr": 38.207,
+      "pipeline_cr": 21.2849,
+      "unborn_cr": 14.7632,
+      "landing_cr": 74.2551
+    },
+    "Partnerships Pod": {
+      "ytd_cr": 33.338,
+      "pipeline_cr": 16.5084,
+      "unborn_cr": 12.8818,
+      "landing_cr": 62.7282
+    },
+    "SMB Pod": {
+      "ytd_cr": 8.46,
+      "pipeline_cr": 5.2325,
+      "unborn_cr": 3.2689,
+      "landing_cr": 16.9614
+    }
+  },
+  "gap_to_398_cr": 54.5372,
+  "score_validation": {
+    "population": "CRQ submitted before 1 Apr 2026. Label is any Closed Won with a close date in FY27 through 31 Oct.",
+    "n": 906,
+    "score_quintiles": [
+      {
+        "quintile": "Q1 lowest",
+        "n": 182,
+        "fy27_win_rate": 0.4286
+      },
+      {
+        "quintile": "Q2",
+        "n": 181,
+        "fy27_win_rate": 0.4309
+      },
+      {
+        "quintile": "Q3",
+        "n": 181,
+        "fy27_win_rate": 0.4033
+      },
+      {
+        "quintile": "Q4",
+        "n": 181,
+        "fy27_win_rate": 0.4641
+      },
+      {
+        "quintile": "Q5 highest",
+        "n": 181,
+        "fy27_win_rate": 0.4641
+      }
+    ],
+    "loss_quintiles": [
+      {
+        "quintile": "Q1 lowest",
+        "n": 184,
+        "fy27_win_rate": 0.3804
+      },
+      {
+        "quintile": "Q2",
+        "n": 179,
+        "fy27_win_rate": 0.3855
+      },
+      {
+        "quintile": "Q3",
+        "n": 181,
+        "fy27_win_rate": 0.453
+      },
+      {
+        "quintile": "Q4",
+        "n": 181,
+        "fy27_win_rate": 0.4475
+      },
+      {
+        "quintile": "Q5 highest",
+        "n": 181,
+        "fy27_win_rate": 0.5249
+      }
+    ],
+    "uninsured_n": 478,
+    "uninsured_cyber_win_rate": 0.0,
+    "insured_cyber_win_rate": 0.08177570093457943,
+    "note": "Loss quintiles are the validated ranking signal. Gap flags select the SKU. They were tested and do not rank-order wins."
+  },
+  "motion": {
+    "scored_accounts": 1558,
+    "pursue_n": 858,
+    "fy27_bookings_on_crq_accounts_cr": 136.0595,
+    "fy27_wins_on_crq_accounts": 1174,
+    "uninsured_n": 826,
+    "pilot_accounts": 50,
+    "pilot_close_rate_assumption": 0.1,
+    "pilot_inr": 3140000.0,
+    "pilot_cr": 0.314,
+    "sku_median_inr": {
+      "cyber_ins": 640000.0,
+      "vapt": 340000.0,
+      "ir_retainer": 810000.0,
+      "iso_42001": 490107.5,
+      "managed_edr": 1420000.0
+    },
+    "existing_client_campaign_cr": 26.1725,
+    "existing_client_spend_inr": 900000.0
+  },
+  "crm_pipeline_snapshot_cr": 441.6056,
+  "crm_pipeline_snapshot_deals": 2703
+}

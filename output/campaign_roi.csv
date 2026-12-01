@@ -1,0 +1,21 @@
+campaign_id,campaign_name,campaign_type,spend_inr,bookings_inr,roi
+C20,Existing client programme: renewals and cross-sell,Existing Client,900000,261725398.35,290.80599816666665
+C13,Outbound calling: BFSI CISOs,Outbound Calling,11400000,165579305.0,14.52450043859649
+C18,Partner co-sell: MSP and SI channel,Partner,7800000,145751983.0,18.686151666666667
+C19,Customer referral programme,Referral,3600000,141491760.0,39.303266666666666
+C17,Partner co-sell: insurance brokers,Partner,6600000,109763121.05,16.630775916666668
+C09,LinkedIn Lead Gen Ads: VAPT and pentest,LinkedIn Ads,8550000,107392765.0,12.56055730994152
+C12,LinkedIn organic: founder and company page posts,LinkedIn Organic,4500000,87069870.0,19.34886
+C14,Outbound calling: SaaS compliance,Outbound Calling,9000000,86854500.0,9.6505
+C02,CISO Roundtable Bengaluru,Event,1950000,74736562.0,38.32644205128205
+C11,LinkedIn Sponsored Content: CISO audience,LinkedIn Ads,7200000,67832000.0,9.421111111111111
+C10,LinkedIn Lead Gen Ads: cyber insurance,LinkedIn Ads,5700000,53486715.0,9.383634210526315
+C06,LinkedIn Live: Surviving a ransomware incident,LinkedIn Live,330000,52502862.0,159.09958181818183
+C07,"LinkedIn Live: Cyber insurance claims, what gets paid",LinkedIn Live,285000,44549820.0,156.31515789473684
+C16,Outbound calling: GCC and US mid-market,Outbound Calling,12600000,30911265.0,2.453275
+C15,Outbound calling: Manufacturing IT heads,Outbound Calling,8400000,30164200.0,3.5909761904761903
+C05,LinkedIn Live: DPDPA readiness in 90 days,LinkedIn Live,270000,15570800.0,57.66962962962963
+C08,LinkedIn Live: SOC 2 for SaaS founders,LinkedIn Live,360000,2830000.0,7.861111111111111
+C01,FinSec Expo Mumbai 2025 (Platinum booth),Event,12600000,1960000.0,0.15555555555555556
+C03,Gulf Security Summit Dubai,Event,9300000,932400.0,0.10025806451612904
+C04,FinSec Expo Mumbai 2026 (Platinum booth),Event,14400000,195000.0,0.013541666666666667

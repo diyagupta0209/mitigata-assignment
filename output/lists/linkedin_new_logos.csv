@@ -1,0 +1,81 @@
+account_id,account_name,segment,industry,employee_band,is_regulated,score,sku,reason,first_name,last_name,job_title
+A5038,QUANTAWORKS BANK LTD,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A1463,Navaridge Payments Private Limited,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",LAYLA,Reddy,Security Analyst
+A1510,Kalcrest Bank Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Diya,Reddy,Security Analyst
+A1452,Tatvastack Finserv Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Nikhil,Mukherjee,CFO
+A3903,Quantaworks Bank Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Nandini,Tiwari,CIO
+A4424,Navacrest Payments Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Rekha,Sandhu,CISO
+A1122,Quantaworks Finserv Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Aditya,Al Mansoori,CISO
+A4948,Zenridge Payments Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Priya,Shetty,CTO
+A4997,Zarinex Payments Ltd ,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A0762,Corforge Bank Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Divya,Deshmukh,IT Security Manager
+A0667,Dhrusphere Bank Private Limited  ,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Joseph,Saxena,CFO
+A0097,Winogate Payments Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Ananya,Gupta,CIO
+A1862,Nornex Capital Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Maria,Shetty,CISO
+A1000,Brigrid Finserv Private Limited,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Siddharth,D'Souza,Finance Controller
+A4254,Heliomont Payments Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Kavya,Sen,CISO
+A3857,Rudrapith Lending Pvt Ltd,Enterprise,BFSI,5001+,Yes,70.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Vikram,Sen,CTO
+A2411,Yugagate Bank Pvt Ltd,Enterprise,BFSI,1001-5000,Yes,64.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Kavya,Das,CFO
+A3635,Zencrest Bank Pvt Ltd,Enterprise,BFSI,1001-5000,Yes,64.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Emma,Bhat,CISO
+A1929,Haridale Insurance Broking Ltd,Enterprise,BFSI,1001-5000,Yes,64.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Deepak,Rathore,CISO
+A3522,Xenoforge Bank Pvt Ltd,Enterprise,BFSI,1001-5000,Yes,64.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Riya,Malhotra,CISO
+A2604,Tatvaridge Finserv Pvt Ltd,Enterprise,BFSI,1001-5000,Yes,64.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Ramesh,Agarwal,Finance Controller
+A5003,XENOFORGE BANK PVT LTD,Enterprise,BFSI,1001-5000,Yes,64.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A4356,Norgate Bank Pvt Ltd,Enterprise,BFSI,1001-5000,Yes,64.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A4231,Navaloom Lending Pvt Ltd,Enterprise,BFSI,1001-5000,Yes,64.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Rohan,Malhotra,CISO
+A2818,Chitranex  Diagnostics Pvt Ltd,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,Wei,Das,CIO
+A4112,Helioworks Diagnostics Private Limited,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,Rohan,Sheikh,CTO
+A3385,Orinex Healthcare Ltd,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,Rekha,Tan,CFO
+A3034,Helioleaf Healthcare Private Limited,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,James,Iyer,CFO
+A3516,Haricore Lifesciences Pvt Ltd,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,Varun,Deshmukh,Security Analyst
+A1938,Gradale Diagnostics Private Limited,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,Omar,Sheikh,Finance Controller
+A3838,pracore pharma ltd,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,Varun,Tiwari,CTO
+A4614,Udayapath Healthcare Limited,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,Tanvi,Kapoor,Head of Information Security
+A3253,Indutrix Lifesciences Pvt Ltd,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,mei,THOMAS,CIO
+A2483,Haripith Lifesciences Pvt Ltd,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,,,
+A3750,Evodale Pharma Private Limited,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,Tanvi,D'Souza,VP Engineering
+A3777,Oricrest Lifesciences Pvt Ltd,Enterprise,Healthcare,5001+,Yes,61.0,vapt,India logo with no won deal. Lead with VAPT.,,,
+A2844,Oricrest Lending Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Daniel,Ghosh,Finance Controller
+A1135,Surawave Payments Private Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Omar,Sandhu,CTO
+A1721,Junoport Insurance Broking Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Layla,Hughes,CISO
+A4983,TATVAVANA BANK PVT LTD,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A4764,BRILINE PAYMENTS PVT LTD,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Ananya,Das,CISO
+A2586,Chitrapith Payments Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Nandini,Gupta,Finance Controller
+A4431,Dynaleaf Payments Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Joseph,Sharma,Security Analyst
+A3947,Rudrapath Bank Private Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",wei,DESHMUKH,CISO
+A3999,Corforge Lending Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Arjun,Ghosh,Finance Controller
+A4479,Harivana Capital Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Sanjay,Gill,IT Manager
+A1087,Astavana Insurance Broking Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Ishaan,Bhat,Finance Controller
+A4399,Zaripoint Finserv Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Mei,Banerjee,IT Security Manager
+A4435,Fluxstack Insurance Broking Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Neha,Thomas,Head of Information Security
+A3873,Elagate Payments Private Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Shreya,Ghosh,IT Security Manager
+A0218,Ikonpith Finserv Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Karthik,Verma,CTO
+A0833,  Jivamark Finserv Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Maria,Shetty,Head of Information Security
+A2212,Velgrid Capital Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Pooja,Brooks,CFO
+A2054,Krimont Lending Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Pooja,Nair,CFO
+A5119,Pravana Finserv Pvt Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A0113,Navavana Bank Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Nikhil,Banerjee,DevOps Lead
+A3816,Zaridale Capital Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Riya,Pandey,CFO
+A4311,Quantasphere Payments Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Diya,Hughes,IT Security Manager
+A0963,Zarivana  Finserv Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Ethan,Deshmukh,VP Engineering
+A4826,Hariridge Payments Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Manish,Malhotra,CIO
+A2486,Kalloom Payments Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Ananya,Rao,CIO
+A4810,Origrid Lending Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Gurleen,Malhotra,Finance Controller
+A4683,Garudafield Payments Private Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Mei,Deshmukh,CISO
+A4739,Corwave Insurance Broking Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Ayesha,Joshi,Security Analyst
+A0772,Fluxnex Insurance Broking Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Pranav,Banerjee,CIO
+A4751,Yugaport Payments Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Riya,Hughes,CTO
+A3686,Altoridge Capital Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Pranav,Mishra,CISO
+A4799,Tatvanex Payments Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Mei,Khan,CISO
+A2185,Zarileaf Lending Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Suresh,Malhotra,DevOps Lead
+A4688,Garudapoint Capital Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",rohan,MUKHERJEE,CISO
+A0846,Garudapath Finserv Private Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Arjun,Chauhan,CIO
+A1876,Yugagrid Lending Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Ishaan,Yadav,CIO
+A4388,Prapath Lending Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Meera,Thomas,CFO
+A1558,Vayapath Lending Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Divya,Bansal,CIO
+A0266,Ikonvana Finserv Private Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A4086,Winovana Insurance Broking Private Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A4996,Garudadale Lending Pvt Limited,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A4218,Junovana Lending Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",,,
+A0303,  Jivagate Lending Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",Aarav,Mathew,CFO
+A1039,Kritrix Capital Pvt Ltd,Mid-Market,BFSI,501-1000,Yes,58.0,rbi_cyber,"India BFSI logo with no won deal. Lead with the RBI cyber framework, then VAPT.",James,Banerjee,CTO
