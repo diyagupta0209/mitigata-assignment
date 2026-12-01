@@ -1,0 +1,51 @@
+pod,stage,expected_inr
+Enterprise Pod,Demo & Requirements,44882274.5808
+Enterprise Pod,Invoice Request,5774610.0
+Enterprise Pod,Invoice Sent,19058547.5
+Enterprise Pod,Lead,25831781.36343
+Enterprise Pod,Meeting Fixed,24658094.431250002
+Enterprise Pod,Negotiation,73957486.26875
+Enterprise Pod,Procurement,158723362.344375
+Enterprise Pod,Questionnaire,31786158.3
+Enterprise Pod,Scoping (Sales Ops),40956965.7875
+Enterprise Pod,Signed PO Received,17053522.5
+International Pod,Demo & Requirements,17369650.37075
+International Pod,Invoice Request,2971700.2800000003
+International Pod,Invoice Sent,5805114.67
+International Pod,Lead,6215358.36735
+International Pod,Meeting Fixed,12021453.08074375
+International Pod,Negotiation,35662181.28751375
+International Pod,Procurement,50832367.4228625
+International Pod,Questionnaire,7111475.3448
+International Pod,Scoping (Sales Ops),23455091.69295
+International Pod,Signed PO Received,763114.7
+Mid-Market Pod,Demo & Requirements,20318973.2775
+Mid-Market Pod,Invoice Request,2439150.0
+Mid-Market Pod,Invoice Sent,6599160.0
+Mid-Market Pod,Lead,9606774.15
+Mid-Market Pod,Meeting Fixed,9937424.84
+Mid-Market Pod,Negotiation,65925732.4183
+Mid-Market Pod,Procurement,60276015.675
+Mid-Market Pod,Questionnaire,15304568.7175
+Mid-Market Pod,Scoping (Sales Ops),12795634.875
+Mid-Market Pod,Signed PO Received,9645970.0
+Partnerships Pod,Demo & Requirements,21362792.4625
+Partnerships Pod,Invoice Request,4379200.0
+Partnerships Pod,Invoice Sent,7240342.5
+Partnerships Pod,Lead,14260085.968050001
+Partnerships Pod,Meeting Fixed,11956468.9125
+Partnerships Pod,Negotiation,16704780.975
+Partnerships Pod,Procurement,49195678.1175
+Partnerships Pod,Questionnaire,19969350.8825
+Partnerships Pod,Scoping (Sales Ops),15855406.450000001
+Partnerships Pod,Signed PO Received,4159780.0
+SMB Pod,Demo & Requirements,4640630.560625
+SMB Pod,Invoice Request,1222220.0
+SMB Pod,Invoice Sent,1936370.0
+SMB Pod,Lead,7341332.28957
+SMB Pod,Meeting Fixed,2299218.5475000003
+SMB Pod,Negotiation,4114180.2
+SMB Pod,Procurement,20720315.99925
+SMB Pod,Questionnaire,3736847.67
+SMB Pod,Scoping (Sales Ops),4162644.24
+SMB Pod,Signed PO Received,2150845.0
